@@ -2,10 +2,10 @@
   "month": "2026-11",
   "sites": {
     "kakao": {
-      "days_collected": 25,
+      "days_collected": 26,
       "date_range": [
         "2026-11-01",
-        "2026-11-25"
+        "2026-11-26"
       ],
       "items": [
         {
@@ -16,8 +16,8 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261124171052_96f94098901743fcb5798a97850fbdd5.jpg",
           "avg_rank": 1.0,
           "best_rank": 1,
-          "top1_days": 25,
-          "appearances": 25,
+          "top1_days": 26,
+          "appearances": 26,
           "delta": {
             "type": "flat",
             "value": 0
@@ -32,7 +32,7 @@
           "avg_rank": 2.0,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "flat",
             "value": 0
@@ -47,7 +47,7 @@
           "avg_rank": 3.4,
           "best_rank": 3,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "up",
             "value": 1
@@ -62,22 +62,22 @@
           "avg_rank": 4.8,
           "best_rank": 3,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "up",
             "value": 2
           }
         },
         {
-          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10입 - 슬리브 기프트 에디션 (공식수입)",
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10+1입 - 슬리브 기프트 에디션 (공식수입)",
           "brand": "오쏘몰",
           "price": 43900,
           "link": "https://gift.kakao.com/product/11866425",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261015103203_b8bc495679ff4e64935331509be98c02.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261125142746_51d66a033eb943c3868dc2fbe0fb0b99.jpg",
           "avg_rank": 5.3,
           "best_rank": 3,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "up",
             "value": 7
@@ -89,13 +89,13 @@
           "price": 30000,
           "link": "https://gift.kakao.com/product/14022928",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119185833_f583b2010cbd4fb3a20a94976988dec0.jpg",
-          "avg_rank": 7.7,
+          "avg_rank": 7.6,
           "best_rank": 3,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "down",
-            "value": 4
+            "value": 3
           }
         },
         {
@@ -104,13 +104,13 @@
           "price": 20000,
           "link": "https://gift.kakao.com/product/7320451",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260901110153_bb9a8b1870e2492e99dbbf1747444c66.jpg",
-          "avg_rank": 8.2,
+          "avg_rank": 8.1,
           "best_rank": 6,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -122,10 +122,10 @@
           "avg_rank": 8.2,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -137,10 +137,10 @@
           "avg_rank": 8.5,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "up",
-            "value": 2
+            "value": 1
           }
         },
         {
@@ -149,13 +149,13 @@
           "price": 31000,
           "link": "https://gift.kakao.com/product/12159594",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261123093258_3b52414f217b4ce18c2132b94cd9bb71.jpg",
-          "avg_rank": 10.6,
+          "avg_rank": 10.7,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "down",
-            "value": 5
+            "value": 6
           }
         },
         {
@@ -164,13 +164,28 @@
           "price": 46400,
           "link": "https://gift.kakao.com/product/7066484",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261123092520_9e42c3a5446c471a85216eb506ec7830.jpg",
-          "avg_rank": 11.0,
+          "avg_rank": 11.2,
           "best_rank": 6,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "down",
-            "value": 4
+            "value": 6
+          }
+        },
+        {
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입 (소비기한 2027년 4월 7일~)",
+          "brand": "오쏘몰",
+          "price": 75000,
+          "link": "https://gift.kakao.com/product/11691875",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112084440_1935c949acb84de3b15ed965a07d5995.png",
+          "avg_rank": 11.8,
+          "best_rank": 6,
+          "top1_days": 0,
+          "appearances": 8,
+          "delta": {
+            "type": "down",
+            "value": 3
           }
         },
         {
@@ -179,13 +194,13 @@
           "price": 29000,
           "link": "https://gift.kakao.com/product/999713",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250707082607_8bbbfe2e4a3641e3996324de4c0e3909.jpeg",
-          "avg_rank": 14.2,
+          "avg_rank": 14.5,
           "best_rank": 12,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 6
           }
         },
         {
@@ -197,25 +212,10 @@
           "avg_rank": 15.2,
           "best_rank": 10,
           "top1_days": 0,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
-            "type": "up",
-            "value": 2
-          }
-        },
-        {
-          "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 30입 / 1박스",
-          "brand": "옵티젠",
-          "price": 59900,
-          "link": "https://gift.kakao.com/product/11090567",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119185905_22d4bd51b53c4d9ca0ad9341cc33630f.jpg",
-          "avg_rank": 15.2,
-          "best_rank": 5,
-          "top1_days": 0,
-          "appearances": 9,
-          "delta": {
-            "type": "down",
-            "value": 13
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -227,10 +227,25 @@
           "avg_rank": 15.3,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 23,
+          "appearances": 24,
           "delta": {
             "type": "up",
-            "value": 3
+            "value": 1
+          }
+        },
+        {
+          "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 30입 / 1박스",
+          "brand": "옵티젠",
+          "price": 59900,
+          "link": "https://gift.kakao.com/product/11090567",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119185905_22d4bd51b53c4d9ca0ad9341cc33630f.jpg",
+          "avg_rank": 15.4,
+          "best_rank": 5,
+          "top1_days": 0,
+          "appearances": 10,
+          "delta": {
+            "type": "down",
+            "value": 12
           }
         },
         {
@@ -239,10 +254,10 @@
           "price": 23800,
           "link": "https://gift.kakao.com/product/7948462",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261116094414_c52c2e996383437095e11471a2d924e9.jpg",
-          "avg_rank": 15.9,
+          "avg_rank": 16.1,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 16,
+          "appearances": 17,
           "delta": {
             "type": "up",
             "value": 1
@@ -269,13 +284,13 @@
           "price": 37900,
           "link": "https://gift.kakao.com/product/7044096",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261102082307_69c1b329f968444584a2c579c8dca05e.jpg",
-          "avg_rank": 16.3,
+          "avg_rank": 16.4,
           "best_rank": 13,
           "top1_days": 0,
-          "appearances": 23,
+          "appearances": 24,
           "delta": {
-            "type": "up",
-            "value": 3
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -284,10 +299,10 @@
           "price": 15900,
           "link": "https://gift.kakao.com/product/5551542",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260513082713_f5025425b9024348b2621639f67a34af.jpg",
-          "avg_rank": 16.7,
+          "avg_rank": 16.6,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 19,
+          "appearances": 20,
           "delta": {
             "type": "up",
             "value": 3
@@ -343,10 +358,10 @@
       "label": "카카오톡 선물하기"
     },
     "daiso": {
-      "days_collected": 25,
+      "days_collected": 26,
       "date_range": [
         "2026-11-01",
-        "2026-11-25"
+        "2026-11-26"
       ],
       "items": [
         {
@@ -358,7 +373,7 @@
           "avg_rank": 1.9,
           "best_rank": 1,
           "top1_days": 16,
-          "appearances": 25,
+          "appearances": 26,
           "delta": {
             "type": "down",
             "value": 2
@@ -370,13 +385,13 @@
           "price": 3000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=610911102&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20260907/thumb/300/D3MtLfS4wvzyyoiG4ppT610911102_00_01D3MtLfS4wvzyyoiG4ppT.jpg",
-          "avg_rank": 3.5,
+          "avg_rank": 3.6,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
             "type": "down",
-            "value": 2
+            "value": 4
           }
         },
         {
@@ -385,13 +400,13 @@
           "price": 5000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=591581931&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261028/thumb/300/CgML6RHO2yPxJMu6Aa2r591581931_00_00CgML6RHO2yPxJMu6Aa2r.jpg",
-          "avg_rank": 3.6,
+          "avg_rank": 3.9,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 17,
+          "appearances": 18,
           "delta": {
             "type": "down",
-            "value": 5
+            "value": 8
           }
         },
         {
@@ -400,10 +415,10 @@
           "price": 2000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=025575279&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261020/thumb/300/Z2XnO6JE9zpIdYULVsQV025575279_00_01Z2XnO6JE9zpIdYULVsQV.jpg",
-          "avg_rank": 3.8,
+          "avg_rank": 4.1,
           "best_rank": 1,
           "top1_days": 5,
-          "appearances": 15,
+          "appearances": 16,
           "delta": {
             "type": "down",
             "value": 7
@@ -490,13 +505,13 @@
           "price": 5000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000314&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261014/thumb/300/S54HFdVe7PjmJDiYnLDM600000314_00_01S54HFdVe7PjmJDiYnLDM.png",
-          "avg_rank": 6.8,
+          "avg_rank": 7.0,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 13,
+          "appearances": 14,
           "delta": {
             "type": "down",
-            "value": 3
+            "value": 5
           }
         },
         {
@@ -523,10 +538,10 @@
           "avg_rank": 7.8,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 13,
+          "appearances": 14,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 3
           }
         }
       ],
@@ -534,25 +549,40 @@
       "label": "다이소몰"
     },
     "oliveyoung": {
-      "days_collected": 25,
+      "days_collected": 26,
       "date_range": [
         "2026-11-01",
-        "2026-11-25"
+        "2026-11-26"
       ],
       "items": [
         {
           "name": "(파격특가) 오쏘몰 바이탈 M/F 7개입 (7일분) (2027년 4월~)",
           "brand": "오쏘몰",
           "price": 35800,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002526&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=5",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002526&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=1",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100252604ko.jpg?l=ko",
           "avg_rank": 1.8,
           "best_rank": 1,
-          "top1_days": 11,
-          "appearances": 25,
+          "top1_days": 12,
+          "appearances": 26,
           "delta": {
-            "type": "down",
-            "value": 4
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[파격특가] 오쏘몰 이뮨 멀티비타민&미네랄 30입(27년 4월~)",
+          "brand": "오쏘몰",
+          "price": 68000,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000249860&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=3",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/B00000024986005ko.jpg?l=ko",
+          "avg_rank": 4.1,
+          "best_rank": 1,
+          "top1_days": 2,
+          "appearances": 16,
+          "delta": {
+            "type": "up",
+            "value": 6
           }
         },
         {
@@ -564,100 +594,85 @@
           "avg_rank": 4.1,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 8,
+          "appearances": 9,
           "delta": {
             "type": "down",
             "value": 2
-          }
-        },
-        {
-          "name": "[파격특가] 오쏘몰 이뮨 멀티비타민&미네랄 30입(27년 4월~)",
-          "brand": "오쏘몰",
-          "price": 68000,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000249860&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=8",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/B00000024986005ko.jpg?l=ko",
-          "avg_rank": 4.2,
-          "best_rank": 1,
-          "top1_days": 2,
-          "appearances": 15,
-          "delta": {
-            "type": "up",
-            "value": 1
           }
         },
         {
           "name": "덴프스 덴마크 유산균이야기 우먼 2개월분(질유산균) + 철분 헤모케어 3포 증정",
           "brand": "덴프스",
           "price": 31900,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000202658&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=1",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000202658&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=2",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020265829ko.jpg?l=ko",
-          "avg_rank": 5.3,
+          "avg_rank": 5.2,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
             "type": "up",
-            "value": 6
+            "value": 5
           }
         },
         {
           "name": "[한선화 PICK] 프로뉴트리션 듀얼플랜 다이어트 유산균 14포",
           "brand": "프로뉴트리션",
           "price": 35800,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205496&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=4",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205496&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=10",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020549621ko.jpg?l=ko",
-          "avg_rank": 5.3,
+          "avg_rank": 5.5,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 21,
+          "appearances": 22,
           "delta": {
             "type": "down",
-            "value": 2
+            "value": 8
           }
         },
         {
           "name": "지노마스터 질유산균 30캡슐 기획 (+보라지유 5일분) (1개월분)",
           "brand": "지노마스터",
           "price": 27400,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000244929&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=7",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000244929&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=5",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024492948ko.jpg?l=ko",
-          "avg_rank": 6.7,
+          "avg_rank": 6.6,
           "best_rank": 3,
           "top1_days": 0,
-          "appearances": 22,
+          "appearances": 23,
           "delta": {
             "type": "up",
-            "value": 2
+            "value": 4
           }
         },
         {
           "name": "[덴프스] 덴마크 유산균이야기 30캡슐 1+1 기획 (+트루바이타민 3포 증정)",
           "brand": "덴프스",
           "price": 32000,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=2",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=6",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020686148ko.jpg?l=ko",
-          "avg_rank": 7.2,
+          "avg_rank": 7.1,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 18,
+          "appearances": 19,
           "delta": {
             "type": "up",
-            "value": 6
+            "value": 2
           }
         },
         {
           "name": "CJ 바이오코어 유산균 3종 (피부/다이어트/500억)",
           "brand": "바이오코어유산균",
           "price": 13950,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200143&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=5",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200143&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=8",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020014349ko.jpg?l=ko",
-          "avg_rank": 7.2,
+          "avg_rank": 7.3,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 8,
+          "appearances": 9,
           "delta": {
-            "type": "up",
-            "value": 3
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -694,15 +709,15 @@
           "name": "[올영단독] 지노마스터 질유산균 70캡슐 (70일분)",
           "brand": "지노마스터",
           "price": 59000,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000249509&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=10",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000249509&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=9",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024950901ko.png?l=ko",
-          "avg_rank": 8.2,
+          "avg_rank": 8.3,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 10,
+          "appearances": 11,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 1
           }
         }
       ],
