@@ -1,14 +1,14 @@
 {
   "generated_from_dates": [
-    "2026-12-13 00:01",
-    "2026-12-14 03:22"
+    "2026-12-14 03:22",
+    "2026-12-14 07:09"
   ],
   "sites": {
     "kakao": {
       "id": "kakao",
       "label": "카카오톡 선물하기",
-      "date": "2026-12-13 00:01",
-      "prev_date": "2026-12-12",
+      "date": "2026-12-14 07:09",
+      "prev_date": "2026-12-13",
       "prev_gap_days": 1,
       "count": 10,
       "items": [
@@ -27,28 +27,28 @@
           }
         },
         {
-          "key": "556025",
-          "rank": 2,
-          "brand": "정관장",
-          "name": "면역력 선물 [정관장] 에브리타임 레귤러 (10ml x 30포) _ 대한민국 명품 홍삼정농축액 함유",
-          "price": 55500,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/556025",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261209143609_342dd1a422994cdeaf997428c0b6d99f.jpg",
-          "delta": {
-            "type": "up",
-            "value": 1
-          }
-        },
-        {
           "key": "7608679",
-          "rank": 3,
+          "rank": 2,
           "brand": "옵티젠",
           "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 10입 / 1박스",
           "price": 26900,
           "ad": false,
           "link": "https://gift.kakao.com/product/7608679",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119180908_7a4d2bfaf4214c9e80af6e03c7cb18ec.jpg",
+          "delta": {
+            "type": "up",
+            "value": 1
+          }
+        },
+        {
+          "key": "556025",
+          "rank": 3,
+          "brand": "정관장",
+          "name": "면역력 선물 [정관장] 에브리타임 레귤러 (10ml x 30포) _ 대한민국 명품 홍삼정농축액 함유",
+          "price": 55500,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/556025",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261209143609_342dd1a422994cdeaf997428c0b6d99f.jpg",
           "delta": {
             "type": "down",
             "value": 1
@@ -83,22 +83,8 @@
           }
         },
         {
-          "key": "2941722",
-          "rank": 6,
-          "brand": "정관장",
-          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 에너지 활기력샷 3입",
-          "price": 33900,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/2941722",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261209152914_c04e7b4843944191b775c1a57eaa2fa5.jpg",
-          "delta": {
-            "type": "up",
-            "value": 2
-          }
-        },
-        {
           "key": "14022928",
-          "rank": 7,
+          "rank": 6,
           "brand": "옵티젠",
           "name": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스",
           "price": 30000,
@@ -106,13 +92,41 @@
           "link": "https://gift.kakao.com/product/14022928",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261119185833_f583b2010cbd4fb3a20a94976988dec0.jpg",
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 1
+          }
+        },
+        {
+          "key": "11691875",
+          "rank": 7,
+          "brand": "오쏘몰",
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입 (소비기한 2027년 4월 7일~)",
+          "price": 75000,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/11691875",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261213220238_8e7f7d068fed4b788c0bcfcd52ecbe1f.jpeg",
+          "delta": {
+            "type": "up",
+            "value": 11
+          }
+        },
+        {
+          "key": "2941722",
+          "rank": 8,
+          "brand": "정관장",
+          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 에너지 활기력샷 3입",
+          "price": 33900,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/2941722",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261209152914_c04e7b4843944191b775c1a57eaa2fa5.jpg",
+          "delta": {
+            "type": "down",
+            "value": 2
           }
         },
         {
           "key": "2484405",
-          "rank": 8,
+          "rank": 9,
           "brand": "오쏘몰",
           "name": "\"7입 본품 증정\" 오쏘몰 이뮨 멀티비타민&미네랄 30입+오쏘몰 바이탈m/f 7입 증정 - 시그니처 기프트 에디션 (공식수입)",
           "price": 105000,
@@ -121,12 +135,12 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261210162030_658bca16ddaf4ef096e9378d4e7cff4e.jpg",
           "delta": {
             "type": "down",
-            "value": 2
+            "value": 1
           }
         },
         {
           "key": "12159594",
-          "rank": 9,
+          "rank": 10,
           "brand": "정관장",
           "name": "신상비타민선물 [정관장] 활기마이트(액상30ml+분말500mg) 7입 + [증정] 에너지 활기력샷 3입",
           "price": 31000,
@@ -134,22 +148,8 @@
           "link": "https://gift.kakao.com/product/12159594",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261211142342_d7fe675203f94e999d84d2978fae62a9.jpg",
           "delta": {
-            "type": "up",
+            "type": "down",
             "value": 1
-          }
-        },
-        {
-          "key": "7320451",
-          "rank": 10,
-          "brand": "센트룸",
-          "name": "[센트룸] 맛있는 멀티비타민 미네랄 멀티구미 (80구미)",
-          "price": 19900,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/7320451",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
-          "delta": {
-            "type": "up",
-            "value": 6
           }
         }
       ]
