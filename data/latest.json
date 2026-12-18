@@ -1,14 +1,14 @@
 {
   "generated_from_dates": [
-    "2026-12-17 02:31",
-    "2026-12-18 14:53"
+    "2026-12-18 14:53",
+    "2026-12-18 18:58"
   ],
   "sites": {
     "kakao": {
       "id": "kakao",
       "label": "카카오톡 선물하기",
-      "date": "2026-12-17 02:31",
-      "prev_date": "2026-12-16",
+      "date": "2026-12-18 18:58",
+      "prev_date": "2026-12-17",
       "prev_gap_days": 1,
       "count": 10,
       "items": [
@@ -69,22 +69,8 @@
           }
         },
         {
-          "key": "2941722",
-          "rank": 5,
-          "brand": "정관장",
-          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 버츠비 립밤 + 에너지 활기력샷 3입",
-          "price": 33900,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/2941722",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214141556_bf4ffbef6d694a9881f584fedb95b6e5.jpg",
-          "delta": {
-            "type": "up",
-            "value": 2
-          }
-        },
-        {
           "key": "11866425",
-          "rank": 6,
+          "rank": 5,
           "brand": "오쏘몰",
           "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10입+ODP 1포 증정 - 홀리데이 리미티드 에디션",
           "price": 43900,
@@ -92,13 +78,13 @@
           "link": "https://gift.kakao.com/product/11866425",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095745_3edb9397db704f409d405f06f91f2d67.jpg",
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 1
           }
         },
         {
           "key": "2484405",
-          "rank": 7,
+          "rank": 6,
           "brand": "오쏘몰",
           "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
           "price": 99000,
@@ -106,27 +92,55 @@
           "link": "https://gift.kakao.com/product/2484405",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095539_3934741e33ab42f7a53d442e7b2ff295.jpg",
           "delta": {
-            "type": "down",
-            "value": 2
+            "type": "up",
+            "value": 1
           }
         },
         {
-          "key": "999713",
+          "key": "11090567",
+          "rank": 7,
+          "brand": "옵티젠",
+          "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 30입 / 1박스 (+GIFT키링)",
+          "price": 59900,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/11090567",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261211172147_12d79191f6a44efcac8a75ccd3148a56.jpg",
+          "delta": {
+            "type": "new",
+            "value": null
+          }
+        },
+        {
+          "key": "2941722",
           "rank": 8,
           "brand": "정관장",
-          "name": "[정관장] 활기력 (20ml x 10병)",
-          "price": 24650,
+          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 버츠비 립밤 + 에너지 활기력샷 3입",
+          "price": 33900,
           "ad": false,
-          "link": "https://gift.kakao.com/product/999713",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250707082607_8bbbfe2e4a3641e3996324de4c0e3909.jpeg",
+          "link": "https://gift.kakao.com/product/2941722",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214141556_bf4ffbef6d694a9881f584fedb95b6e5.jpg",
           "delta": {
-            "type": "up",
+            "type": "down",
             "value": 3
           }
         },
         {
-          "key": "6371333",
+          "key": "12492798",
           "rank": 9,
+          "brand": "레모나",
+          "name": "쇼핑백 증정 \"하루 한 포, 비타민C\" 레모나산 50일분 - 카카오프렌즈 +쇼핑백",
+          "price": 11900,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/12492798",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260506134953_f94e94d8826d425cbeff23f903dd804d.jpg",
+          "delta": {
+            "type": "new",
+            "value": null
+          }
+        },
+        {
+          "key": "6371333",
+          "rank": 10,
           "brand": "정관장",
           "name": "[정관장] 활기력부스터 박스 (400mg x 20정 + 20ml x 20병,이중복합제형)",
           "price": 48500,
@@ -136,20 +150,6 @@
           "delta": {
             "type": "down",
             "value": 1
-          }
-        },
-        {
-          "key": "12159594",
-          "rank": 10,
-          "brand": "정관장",
-          "name": "신상비타민선물 [정관장] 활기마이트(액상30ml+분말500mg) 7입 + [증정] 버츠비 립밤 + 에너지 활기력샷 3입",
-          "price": 31000,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/12159594",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214141142_c810d26d01e54858ab3ba696f66512f6.jpg",
-          "delta": {
-            "type": "flat",
-            "value": 0
           }
         }
       ]
