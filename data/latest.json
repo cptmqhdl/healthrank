@@ -1,15 +1,15 @@
 {
   "generated_from_dates": [
-    "2026-12-19 14:40",
-    "2026-12-21 15:14"
+    "2026-12-21 15:14",
+    "2026-12-21 20:04"
   ],
   "sites": {
     "kakao": {
       "id": "kakao",
       "label": "카카오톡 선물하기",
-      "date": "2026-12-19 14:40",
-      "prev_date": "2026-12-18",
-      "prev_gap_days": 1,
+      "date": "2026-12-21 20:04",
+      "prev_date": "2026-12-19",
+      "prev_gap_days": 2,
       "count": 10,
       "items": [
         {
@@ -48,7 +48,7 @@
           "price": 26900,
           "ad": false,
           "link": "https://gift.kakao.com/product/7608679",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214101156_41dd4a768b784980921bbeb07675fa95.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261218163538_3912de4bf0304921bd9f5f1a15eaf372.jpg",
           "delta": {
             "type": "flat",
             "value": 0
@@ -92,8 +92,8 @@
           "link": "https://gift.kakao.com/product/14769345",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
           "delta": {
-            "type": "up",
-            "value": 5
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -106,8 +106,8 @@
           "link": "https://gift.kakao.com/product/2941722",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214141556_bf4ffbef6d694a9881f584fedb95b6e5.jpg",
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -120,36 +120,36 @@
           "link": "https://gift.kakao.com/product/2484405",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095539_3934741e33ab42f7a53d442e7b2ff295.jpg",
           "delta": {
-            "type": "down",
-            "value": 2
+            "type": "flat",
+            "value": 0
           }
         },
         {
-          "key": "999713",
+          "key": "6371333",
           "rank": 9,
           "brand": "정관장",
-          "name": "[정관장] 활기력 (20ml x 10병)",
-          "price": 24650,
+          "name": "[정관장] 활기력부스터 박스 (400mg x 20정 + 20ml x 20병,이중복합제형)",
+          "price": 48500,
           "ad": false,
-          "link": "https://gift.kakao.com/product/999713",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250707082607_8bbbfe2e4a3641e3996324de4c0e3909.jpeg",
+          "link": "https://gift.kakao.com/product/6371333",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160814_080e811fc3284193a168786ff96aa3f7.jpg",
           "delta": {
             "type": "up",
-            "value": 3
+            "value": 4
           }
         },
         {
-          "key": "7066484",
+          "key": "12159594",
           "rank": 10,
           "brand": "정관장",
-          "name": "에너지선물 [정관장] 활기력 에너지박스 (30ml x 16병) + [증정] 버츠비 립밤 + 에너지 활기력샷 3입",
-          "price": 39900,
+          "name": "신상비타민선물 [정관장] 활기마이트(액상30ml+분말500mg) 7입 + [증정] 버츠비 립밤 + 에너지 활기력샷 3입",
+          "price": 31000,
           "ad": false,
-          "link": "https://gift.kakao.com/product/7066484",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214141422_d46a12859ef249ffa099b3ad6a528d5d.jpg",
+          "link": "https://gift.kakao.com/product/12159594",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214141142_c810d26d01e54858ab3ba696f66512f6.jpg",
           "delta": {
             "type": "up",
-            "value": 6
+            "value": 2
           }
         }
       ]
