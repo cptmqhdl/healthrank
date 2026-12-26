@@ -1,14 +1,14 @@
 {
   "generated_from_dates": [
-    "2026-12-25 15:53",
-    "2026-12-26 15:36"
+    "2026-12-26 15:36",
+    "2026-12-26 19:31"
   ],
   "sites": {
     "kakao": {
       "id": "kakao",
       "label": "카카오톡 선물하기",
-      "date": "2026-12-25 15:53",
-      "prev_date": "2026-12-24",
+      "date": "2026-12-26 19:31",
+      "prev_date": "2026-12-25",
       "prev_gap_days": 1,
       "count": 11,
       "items": [
@@ -20,35 +20,35 @@
           "price": 19900,
           "ad": false,
           "link": "https://gift.kakao.com/product/7320451",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214114717_1016a261ad2142d2a35b38b7fa10ef17.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
           "delta": {
             "type": "up",
-            "value": 15
-          }
-        },
-        {
-          "key": "556025",
-          "rank": 1,
-          "brand": "정관장",
-          "name": "면역력 선물 [정관장] 에브리타임 레귤러 (10ml x 30포) _ 대한민국 명품 홍삼정농축액 함유",
-          "price": 55500,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/556025",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160323_63e7045618964eb0bfd2da21f9e89557.jpg",
-          "delta": {
-            "type": "up",
-            "value": 1
+            "value": 16
           }
         },
         {
           "key": "2301047",
-          "rank": 2,
+          "rank": 1,
           "brand": "오쏘몰",
           "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 7입+ODP 1포 증정 - 홀리데이 리미티드 에디션",
           "price": 34900,
           "ad": false,
           "link": "https://gift.kakao.com/product/2301047",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095213_aa0f42eb6893497bab643023f52a5cb5.jpg",
+          "delta": {
+            "type": "up",
+            "value": 1
+          }
+        },
+        {
+          "key": "556025",
+          "rank": 2,
+          "brand": "정관장",
+          "name": "면역력 선물 [정관장] 에브리타임 레귤러 (10ml x 30포) _ 대한민국 명품 홍삼정농축액 함유",
+          "price": 55500,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/556025",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160323_63e7045618964eb0bfd2da21f9e89557.jpg",
           "delta": {
             "type": "down",
             "value": 1
@@ -69,22 +69,50 @@
           }
         },
         {
-          "key": "2484405",
+          "key": "10056171",
           "rank": 4,
+          "brand": "뉴트리포유",
+          "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 7입+2입 선물 - 선물하기 단독 에디션",
+          "price": 19900,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/10056171",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112102140_cb9daf75d089429ca8f8179f200f022c.jpg",
+          "delta": {
+            "type": "up",
+            "value": 3
+          }
+        },
+        {
+          "key": "11866425",
+          "rank": 5,
           "brand": "오쏘몰",
-          "name": "[24시간 한정 오쏘몰 2입 증정] 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10입+ODP 1포 증정 - 홀리데이 리미티드 에디션",
+          "price": 43900,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/11866425",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095745_3edb9397db704f409d405f06f91f2d67.jpg",
+          "delta": {
+            "type": "up",
+            "value": 1
+          }
+        },
+        {
+          "key": "2484405",
+          "rank": 6,
+          "brand": "오쏘몰",
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
           "price": 99000,
           "ad": false,
           "link": "https://gift.kakao.com/product/2484405",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223171641_dfc908477e87468982c0b6dd6334d651.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261226114748_b75603191f3c4161ae1da6a40debd627.jpeg",
           "delta": {
-            "type": "up",
+            "type": "down",
             "value": 2
           }
         },
         {
           "key": "14769345",
-          "rank": 5,
+          "rank": 7,
           "brand": "옵티젠",
           "name": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+증정)_",
           "price": 30000,
@@ -93,35 +121,7 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
           "delta": {
             "type": "down",
-            "value": 1
-          }
-        },
-        {
-          "key": "11866425",
-          "rank": 6,
-          "brand": "오쏘몰",
-          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10입+ODP 1포 증정 - 홀리데이 리미티드 에디션",
-          "price": 43900,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/11866425",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095745_3edb9397db704f409d405f06f91f2d67.jpg",
-          "delta": {
-            "type": "down",
-            "value": 1
-          }
-        },
-        {
-          "key": "10056171",
-          "rank": 7,
-          "brand": "뉴트리포유",
-          "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 7입+2입 선물 - 선물하기 단독 에디션",
-          "price": 19900,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/10056171",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112102140_cb9daf75d089429ca8f8179f200f022c.jpg",
-          "delta": {
-            "type": "flat",
-            "value": 0
+            "value": 2
           }
         },
         {

@@ -2,10 +2,10 @@
   "month": "2026-12",
   "sites": {
     "kakao": {
-      "days_collected": 24,
+      "days_collected": 25,
       "date_range": [
         "2026-12-01",
-        "2026-12-25"
+        "2026-12-26"
       ],
       "items": [
         {
@@ -16,11 +16,11 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095213_aa0f42eb6893497bab643023f52a5cb5.jpg",
           "avg_rank": 1.0,
           "best_rank": 1,
-          "top1_days": 23,
-          "appearances": 24,
+          "top1_days": 24,
+          "appearances": 25,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -32,10 +32,10 @@
           "avg_rank": 2.3,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -47,7 +47,7 @@
           "avg_rank": 2.6,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
             "type": "flat",
             "value": 0
@@ -62,10 +62,10 @@
           "avg_rank": 4.8,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
-            "type": "down",
-            "value": 3
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -77,25 +77,25 @@
           "avg_rank": 4.9,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
-          "name": "[24시간 한정 오쏘몰 2입 증정] 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
           "brand": "오쏘몰",
           "price": 99000,
           "link": "https://gift.kakao.com/product/2484405",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223171641_dfc908477e87468982c0b6dd6334d651.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261226114748_b75603191f3c4161ae1da6a40debd627.jpeg",
           "avg_rank": 6.5,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
-            "type": "up",
-            "value": 2
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -122,7 +122,7 @@
           "avg_rank": 8.4,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
             "type": "down",
             "value": 1
@@ -134,13 +134,13 @@
           "price": 30000,
           "link": "https://gift.kakao.com/product/14769345",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
-          "avg_rank": 8.9,
+          "avg_rank": 8.7,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 9,
+          "appearances": 10,
           "delta": {
             "type": "up",
-            "value": 14
+            "value": 12
           }
         },
         {
@@ -152,7 +152,7 @@
           "avg_rank": 10.2,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
             "type": "up",
             "value": 4
@@ -163,14 +163,14 @@
           "brand": "센트룸",
           "price": 19900,
           "link": "https://gift.kakao.com/product/7320451",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214114717_1016a261ad2142d2a35b38b7fa10ef17.jpg",
-          "avg_rank": 10.5,
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
+          "avg_rank": 10.4,
           "best_rank": 1,
-          "top1_days": 3,
-          "appearances": 27,
+          "top1_days": 4,
+          "appearances": 29,
           "delta": {
             "type": "down",
-            "value": 10
+            "value": 11
           }
         },
         {
@@ -179,13 +179,13 @@
           "price": 31000,
           "link": "https://gift.kakao.com/product/12159594",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223143331_09e71f4603c548f89a999e1af34f238b.jpg",
-          "avg_rank": 11.3,
+          "avg_rank": 11.4,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 23,
+          "appearances": 24,
           "delta": {
             "type": "down",
-            "value": 3
+            "value": 2
           }
         },
         {
@@ -194,28 +194,28 @@
           "price": 24650,
           "link": "https://gift.kakao.com/product/999713",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250707082607_8bbbfe2e4a3641e3996324de4c0e3909.jpeg",
-          "avg_rank": 12.2,
+          "avg_rank": 12.1,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
             "type": "up",
-            "value": 1
+            "value": 2
           }
         },
         {
           "name": "고함량 비타민C 고려은단 메가도스C 3000 100포 / 분말비타민C",
           "brand": "고려은단",
-          "price": 28000,
+          "price": 24900,
           "link": "https://gift.kakao.com/product/3252731",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
-          "avg_rank": 14.3,
+          "avg_rank": 14.2,
           "best_rank": 10,
           "top1_days": 0,
-          "appearances": 21,
+          "appearances": 22,
           "delta": {
             "type": "down",
-            "value": 10
+            "value": 2
           }
         },
         {
@@ -234,6 +234,21 @@
           }
         },
         {
+          "name": "에너지선물 [정관장] 활기력 에너지박스 (30ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
+          "brand": "정관장",
+          "price": 39900,
+          "link": "https://gift.kakao.com/product/7066484",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142604_1fe2073d9448428c83ed1b5c6a3fbbe9.jpg",
+          "avg_rank": 15.2,
+          "best_rank": 10,
+          "top1_days": 0,
+          "appearances": 24,
+          "delta": {
+            "type": "up",
+            "value": 7
+          }
+        },
+        {
           "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입 (소비기한 2027년 4월 7일~)",
           "brand": "오쏘몰",
           "price": 75000,
@@ -249,33 +264,18 @@
           }
         },
         {
-          "name": "에너지선물 [정관장] 활기력 에너지박스 (30ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
-          "brand": "정관장",
-          "price": 39900,
-          "link": "https://gift.kakao.com/product/7066484",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142604_1fe2073d9448428c83ed1b5c6a3fbbe9.jpg",
-          "avg_rank": 15.5,
-          "best_rank": 10,
-          "top1_days": 0,
-          "appearances": 23,
-          "delta": {
-            "type": "up",
-            "value": 7
-          }
-        },
-        {
           "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 30입+스폐셜기프트 - 선물하기 단독 기획팩",
           "brand": "뉴트리포유",
           "price": 56900,
           "link": "https://gift.kakao.com/product/10650891",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261215121445_d5efef7413fe41e080379d8fc51cee1e.jpg",
-          "avg_rank": 15.5,
+          "avg_rank": 15.6,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 23,
+          "appearances": 24,
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "down",
+            "value": 3
           }
         },
         {
@@ -284,43 +284,28 @@
           "price": 59900,
           "link": "https://gift.kakao.com/product/11090567",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261211172147_12d79191f6a44efcac8a75ccd3148a56.jpg",
-          "avg_rank": 15.5,
+          "avg_rank": 15.6,
           "best_rank": 7,
           "top1_days": 0,
-          "appearances": 8,
+          "appearances": 9,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 2
           }
         },
         {
           "name": "고려은단 메가도스 이뮨샷 최고심 에디션 (20개입)+파우치 증정 / 멀티비타민 아미노산 아르기닌",
           "brand": "고려은단",
-          "price": 39900,
+          "price": 37900,
           "link": "https://gift.kakao.com/product/7044096",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261221092901_60ce94dc436147c69d39be979f852b9b.jpg",
-          "avg_rank": 16.0,
+          "avg_rank": 15.9,
           "best_rank": 9,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
-            "type": "down",
-            "value": 2
-          }
-        },
-        {
-          "name": "비타민 선물 추천 아임비타 멀티비타민 이뮨샷 1박스(5입) / 비타민선물 응원선물 에너지 선물 직장동료 선물",
-          "brand": "종근당건강",
-          "price": 15900,
-          "link": "https://gift.kakao.com/product/5551542",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260513082713_f5025425b9024348b2621639f67a34af.jpg",
-          "avg_rank": 16.5,
-          "best_rank": 12,
-          "top1_days": 0,
-          "appearances": 23,
-          "delta": {
-            "type": "down",
-            "value": 4
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -329,13 +314,28 @@
           "price": 64900,
           "link": "https://gift.kakao.com/product/8254873",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223085927_5f5f0666bf83400bb548921dff989019.jpg",
-          "avg_rank": 16.6,
+          "avg_rank": 16.5,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 18,
+          "appearances": 19,
           "delta": {
             "type": "up",
-            "value": 8
+            "value": 4
+          }
+        },
+        {
+          "name": "비타민 선물 추천 아임비타 멀티비타민 이뮨샷 1박스(5입) / 비타민선물 응원선물 에너지 선물 직장동료 선물",
+          "brand": "종근당건강",
+          "price": 15900,
+          "link": "https://gift.kakao.com/product/5551542",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260513082713_f5025425b9024348b2621639f67a34af.jpg",
+          "avg_rank": 16.7,
+          "best_rank": 12,
+          "top1_days": 0,
+          "appearances": 24,
+          "delta": {
+            "type": "down",
+            "value": 5
           }
         },
         {
@@ -347,10 +347,10 @@
           "avg_rank": 17.2,
           "best_rank": 12,
           "top1_days": 0,
-          "appearances": 13,
+          "appearances": 14,
           "delta": {
-            "type": "up",
-            "value": 3
+            "type": "down",
+            "value": 1
           }
         }
       ],
