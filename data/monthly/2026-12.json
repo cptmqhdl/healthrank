@@ -2,10 +2,10 @@
   "month": "2026-12",
   "sites": {
     "kakao": {
-      "days_collected": 28,
+      "days_collected": 29,
       "date_range": [
         "2026-12-01",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "items": [
         {
@@ -16,8 +16,8 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095213_aa0f42eb6893497bab643023f52a5cb5.jpg",
           "avg_rank": 1.1,
           "best_rank": 1,
-          "top1_days": 26,
-          "appearances": 28,
+          "top1_days": 27,
+          "appearances": 29,
           "delta": {
             "type": "flat",
             "value": 0
@@ -32,7 +32,7 @@
           "avg_rank": 2.2,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "flat",
             "value": 0
@@ -47,7 +47,7 @@
           "avg_rank": 2.7,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "flat",
             "value": 0
@@ -62,7 +62,7 @@
           "avg_rank": 4.8,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "down",
             "value": 1
@@ -77,7 +77,7 @@
           "avg_rank": 4.9,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "up",
             "value": 1
@@ -92,7 +92,7 @@
           "avg_rank": 6.4,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "down",
             "value": 1
@@ -119,10 +119,10 @@
           "price": 30000,
           "link": "https://gift.kakao.com/product/14769345",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
-          "avg_rank": 8.4,
+          "avg_rank": 8.2,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 13,
+          "appearances": 14,
           "delta": {
             "type": "up",
             "value": 13
@@ -134,13 +134,13 @@
           "price": 33500,
           "link": "https://gift.kakao.com/product/2941722",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142914_439ebfd0854c4236b9c608e484367b6c.jpg",
-          "avg_rank": 8.5,
+          "avg_rank": 8.4,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -152,10 +152,10 @@
           "avg_rank": 9.9,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "up",
-            "value": 4
+            "value": 3
           }
         },
         {
@@ -164,13 +164,13 @@
           "price": 19900,
           "link": "https://gift.kakao.com/product/7320451",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
-          "avg_rank": 10.6,
+          "avg_rank": 10.7,
           "best_rank": 1,
           "top1_days": 5,
-          "appearances": 33,
+          "appearances": 34,
           "delta": {
             "type": "down",
-            "value": 10
+            "value": 8
           }
         },
         {
@@ -179,13 +179,13 @@
           "price": 32000,
           "link": "https://gift.kakao.com/product/12159594",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223143331_09e71f4603c548f89a999e1af34f238b.jpg",
-          "avg_rank": 11.5,
+          "avg_rank": 11.4,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
-            "type": "down",
-            "value": 2
+            "type": "up",
+            "value": 1
           }
         },
         {
@@ -194,28 +194,13 @@
           "price": 29000,
           "link": "https://gift.kakao.com/product/999713",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250707082607_8bbbfe2e4a3641e3996324de4c0e3909.jpeg",
-          "avg_rank": 12.0,
+          "avg_rank": 12.1,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 28,
-          "delta": {
-            "type": "up",
-            "value": 2
-          }
-        },
-        {
-          "name": "고함량 비타민C 고려은단 메가도스C 3000 100포 / 분말비타민C",
-          "brand": "고려은단",
-          "price": 24900,
-          "link": "https://gift.kakao.com/product/3252731",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
-          "avg_rank": 14.0,
-          "best_rank": 10,
-          "top1_days": 0,
-          "appearances": 25,
+          "appearances": 29,
           "delta": {
             "type": "down",
-            "value": 6
+            "value": 3
           }
         },
         {
@@ -224,27 +209,27 @@
           "price": 46400,
           "link": "https://gift.kakao.com/product/7066484",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142604_1fe2073d9448428c83ed1b5c6a3fbbe9.jpg",
-          "avg_rank": 14.3,
+          "avg_rank": 13.9,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
             "type": "up",
-            "value": 16
+            "value": 15
           }
         },
         {
-          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입 (소비기한 2027년 4월 7일~)",
-          "brand": "오쏘몰",
-          "price": 75000,
-          "link": "https://gift.kakao.com/product/11691875",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261213220238_8e7f7d068fed4b788c0bcfcd52ecbe1f.jpeg",
-          "avg_rank": 15.2,
-          "best_rank": 6,
+          "name": "고함량 비타민C 고려은단 메가도스C 3000 100포 / 분말비타민C",
+          "brand": "고려은단",
+          "price": 24900,
+          "link": "https://gift.kakao.com/product/3252731",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
+          "avg_rank": 13.9,
+          "best_rank": 10,
           "top1_days": 0,
-          "appearances": 12,
+          "appearances": 26,
           "delta": {
-            "type": "up",
+            "type": "down",
             "value": 3
           }
         },
@@ -261,6 +246,21 @@
           "delta": {
             "type": "down",
             "value": 8
+          }
+        },
+        {
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입 (소비기한 2027년 4월 7일~)",
+          "brand": "오쏘몰",
+          "price": 75000,
+          "link": "https://gift.kakao.com/product/11691875",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261213220238_8e7f7d068fed4b788c0bcfcd52ecbe1f.jpeg",
+          "avg_rank": 15.3,
+          "best_rank": 6,
+          "top1_days": 0,
+          "appearances": 13,
+          "delta": {
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -284,13 +284,13 @@
           "price": 37900,
           "link": "https://gift.kakao.com/product/7044096",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261221092901_60ce94dc436147c69d39be979f852b9b.jpg",
-          "avg_rank": 15.8,
+          "avg_rank": 15.7,
           "best_rank": 9,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
-            "type": "up",
-            "value": 2
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -299,13 +299,13 @@
           "price": 64900,
           "link": "https://gift.kakao.com/product/8254873",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223085927_5f5f0666bf83400bb548921dff989019.jpg",
-          "avg_rank": 16.1,
+          "avg_rank": 16.3,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 22,
+          "appearances": 23,
           "delta": {
-            "type": "up",
-            "value": 4
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -314,13 +314,13 @@
           "price": 59900,
           "link": "https://gift.kakao.com/product/11090567",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261211172147_12d79191f6a44efcac8a75ccd3148a56.jpg",
-          "avg_rank": 16.1,
+          "avg_rank": 16.4,
           "best_rank": 7,
           "top1_days": 0,
-          "appearances": 11,
+          "appearances": 12,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 2
           }
         },
         {
@@ -347,10 +347,10 @@
           "avg_rank": 17.4,
           "best_rank": 12,
           "top1_days": 0,
-          "appearances": 15,
+          "appearances": 16,
           "delta": {
             "type": "down",
-            "value": 4
+            "value": 2
           }
         }
       ],
@@ -358,10 +358,10 @@
       "label": "카카오톡 선물하기"
     },
     "daiso": {
-      "days_collected": 29,
+      "days_collected": 30,
       "date_range": [
         "2026-12-01",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "items": [
         {
@@ -370,13 +370,13 @@
           "price": 2000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=025575279&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261020/thumb/300/Z2XnO6JE9zpIdYULVsQV025575279_00_01Z2XnO6JE9zpIdYULVsQV.jpg",
-          "avg_rank": 2.9,
+          "avg_rank": 2.8,
           "best_rank": 1,
-          "top1_days": 7,
-          "appearances": 21,
+          "top1_days": 8,
+          "appearances": 22,
           "delta": {
             "type": "up",
-            "value": 1
+            "value": 2
           }
         },
         {
@@ -415,13 +415,13 @@
           "price": 5000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=942510021&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261130/thumb/300/942510021_00_013rjMOG5F0IGsUOSEf2wP.jpg",
-          "avg_rank": 5.1,
+          "avg_rank": 4.8,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 9,
+          "appearances": 10,
           "delta": {
-            "type": "down",
-            "value": 3
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -445,13 +445,13 @@
           "price": 5000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=591581931&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261028/thumb/300/CgML6RHO2yPxJMu6Aa2r591581931_00_00CgML6RHO2yPxJMu6Aa2r.jpg",
-          "avg_rank": 5.8,
+          "avg_rank": 5.7,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 20,
+          "appearances": 21,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "up",
+            "value": 2
           }
         },
         {
@@ -534,10 +534,10 @@
       "label": "다이소몰"
     },
     "oliveyoung": {
-      "days_collected": 29,
+      "days_collected": 30,
       "date_range": [
         "2026-12-01",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "items": [
         {
@@ -589,30 +589,30 @@
           "name": "[이시안PICK] 생활약속 기분전환 알파플러스 10포 (+1포 증정기획)",
           "brand": "생활약속",
           "price": 16200,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180121&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=6",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180121&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=2",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A00000018012137ko.jpg?l=ko",
-          "avg_rank": 5.3,
+          "avg_rank": 5.2,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 23,
+          "appearances": 24,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "up",
+            "value": 3
           }
         },
         {
           "name": "지노마스터 질유산균 30캡슐 기획 (+보라지유 5일분) (1개월분)",
           "brand": "지노마스터",
           "price": 27400,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000244929&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=4",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000244929&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=5",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024492948ko.jpg?l=ko",
           "avg_rank": 5.5,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 16,
+          "appearances": 17,
           "delta": {
             "type": "up",
-            "value": 4
+            "value": 3
           }
         },
         {
@@ -621,28 +621,43 @@
           "price": 32000,
           "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000206861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=8",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020686148ko.jpg?l=ko",
-          "avg_rank": 5.9,
+          "avg_rank": 6.0,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 19,
+          "appearances": 20,
           "delta": {
             "type": "up",
             "value": 2
           }
         },
         {
-          "name": "[골라담기] CJ웰케어 건강루틴 가격혁명 12종 택 1",
-          "brand": "씨제이웰케어",
-          "price": 5900,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=10",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024786110ko.jpg?l=ko",
+          "name": "[파격특가] 오쏘몰 이뮨 멀티비타민&미네랄 30입(27년 4월~)",
+          "brand": "오쏘몰",
+          "price": 65000,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000249860&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=4",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/B00000024986005ko.jpg?l=ko",
           "avg_rank": 6.2,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 12,
+          "appearances": 11,
           "delta": {
-            "type": "down",
-            "value": 2
+            "type": "up",
+            "value": 3
+          }
+        },
+        {
+          "name": "[골라담기] CJ웰케어 건강루틴 가격혁명 12종 택 1",
+          "brand": "씨제이웰케어",
+          "price": 5900,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=7",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024786110ko.jpg?l=ko",
+          "avg_rank": 6.3,
+          "best_rank": 1,
+          "top1_days": 1,
+          "appearances": 13,
+          "delta": {
+            "type": "up",
+            "value": 1
           }
         },
         {
@@ -661,33 +676,18 @@
           }
         },
         {
-          "name": "[파격특가] 오쏘몰 이뮨 멀티비타민&미네랄 30입(27년 4월~)",
-          "brand": "오쏘몰",
-          "price": 75000,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=B000000249860&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=7",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/B00000024986005ko.jpg?l=ko",
-          "avg_rank": 6.4,
-          "best_rank": 1,
-          "top1_days": 1,
-          "appearances": 10,
-          "delta": {
-            "type": "flat",
-            "value": 0
-          }
-        },
-        {
           "name": "[2026 어워즈] 멜라메이트 구미 일반/로우슈가 40구미 (+테일러센츠 아로마 롤온)",
           "brand": "멜라메이트",
           "price": 16900,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005348&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=8",
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005348&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=6",
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100534802ko.jpg?l=ko",
           "avg_rank": 6.5,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 11,
+          "appearances": 12,
           "delta": {
             "type": "down",
-            "value": 7
+            "value": 5
           }
         },
         {
