@@ -2,10 +2,10 @@
   "month": "2026-12",
   "sites": {
     "kakao": {
-      "days_collected": 27,
+      "days_collected": 28,
       "date_range": [
         "2026-12-01",
-        "2026-12-28"
+        "2026-12-29"
       ],
       "items": [
         {
@@ -16,8 +16,8 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095213_aa0f42eb6893497bab643023f52a5cb5.jpg",
           "avg_rank": 1.1,
           "best_rank": 1,
-          "top1_days": 25,
-          "appearances": 27,
+          "top1_days": 26,
+          "appearances": 28,
           "delta": {
             "type": "flat",
             "value": 0
@@ -29,10 +29,10 @@
           "price": 55500,
           "link": "https://gift.kakao.com/product/556025",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160323_63e7045618964eb0bfd2da21f9e89557.jpg",
-          "avg_rank": 2.3,
+          "avg_rank": 2.2,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
             "type": "flat",
             "value": 0
@@ -47,7 +47,7 @@
           "avg_rank": 2.7,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
             "type": "flat",
             "value": 0
@@ -59,13 +59,13 @@
           "price": 19900,
           "link": "https://gift.kakao.com/product/10056171",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112102140_cb9daf75d089429ca8f8179f200f022c.jpg",
-          "avg_rank": 4.7,
+          "avg_rank": 4.8,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 1
           }
         },
         {
@@ -74,13 +74,13 @@
           "price": 43900,
           "link": "https://gift.kakao.com/product/11866425",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261228085839_8ef119d387084b2a85334b9114f2a9ac.jpg",
-          "avg_rank": 5.0,
+          "avg_rank": 4.9,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 1
           }
         },
         {
@@ -92,10 +92,10 @@
           "avg_rank": 6.4,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 1
           }
         },
         {
@@ -114,33 +114,33 @@
           }
         },
         {
-          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
-          "brand": "정관장",
-          "price": 33500,
-          "link": "https://gift.kakao.com/product/2941722",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142914_439ebfd0854c4236b9c608e484367b6c.jpg",
-          "avg_rank": 8.4,
-          "best_rank": 5,
-          "top1_days": 0,
-          "appearances": 27,
-          "delta": {
-            "type": "flat",
-            "value": 0
-          }
-        },
-        {
           "name": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+증정)_",
           "brand": "옵티젠",
           "price": 30000,
           "link": "https://gift.kakao.com/product/14769345",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
-          "avg_rank": 8.6,
+          "avg_rank": 8.4,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 12,
+          "appearances": 13,
           "delta": {
             "type": "up",
-            "value": 10
+            "value": 13
+          }
+        },
+        {
+          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
+          "brand": "정관장",
+          "price": 33500,
+          "link": "https://gift.kakao.com/product/2941722",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142914_439ebfd0854c4236b9c608e484367b6c.jpg",
+          "avg_rank": 8.5,
+          "best_rank": 5,
+          "top1_days": 0,
+          "appearances": 28,
+          "delta": {
+            "type": "down",
+            "value": 1
           }
         },
         {
@@ -149,13 +149,13 @@
           "price": 54000,
           "link": "https://gift.kakao.com/product/6371333",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160814_080e811fc3284193a168786ff96aa3f7.jpg",
-          "avg_rank": 10.0,
+          "avg_rank": 9.9,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
             "type": "up",
-            "value": 5
+            "value": 4
           }
         },
         {
@@ -164,13 +164,13 @@
           "price": 19900,
           "link": "https://gift.kakao.com/product/7320451",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
-          "avg_rank": 10.4,
+          "avg_rank": 10.6,
           "best_rank": 1,
           "top1_days": 5,
-          "appearances": 32,
+          "appearances": 33,
           "delta": {
             "type": "down",
-            "value": 6
+            "value": 10
           }
         },
         {
@@ -179,13 +179,13 @@
           "price": 32000,
           "link": "https://gift.kakao.com/product/12159594",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223143331_09e71f4603c548f89a999e1af34f238b.jpg",
-          "avg_rank": 11.4,
+          "avg_rank": 11.5,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 26,
+          "appearances": 27,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 2
           }
         },
         {
@@ -197,10 +197,10 @@
           "avg_rank": 12.0,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
             "type": "up",
-            "value": 1
+            "value": 2
           }
         },
         {
@@ -209,13 +209,13 @@
           "price": 24900,
           "link": "https://gift.kakao.com/product/3252731",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
-          "avg_rank": 13.9,
+          "avg_rank": 14.0,
           "best_rank": 10,
           "top1_days": 0,
-          "appearances": 24,
+          "appearances": 25,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 6
           }
         },
         {
@@ -224,13 +224,13 @@
           "price": 46400,
           "link": "https://gift.kakao.com/product/7066484",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142604_1fe2073d9448428c83ed1b5c6a3fbbe9.jpg",
-          "avg_rank": 14.8,
+          "avg_rank": 14.3,
           "best_rank": 1,
-          "top1_days": 1,
-          "appearances": 27,
+          "top1_days": 2,
+          "appearances": 28,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "up",
+            "value": 16
           }
         },
         {
@@ -284,28 +284,13 @@
           "price": 37900,
           "link": "https://gift.kakao.com/product/7044096",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261221092901_60ce94dc436147c69d39be979f852b9b.jpg",
-          "avg_rank": 15.9,
+          "avg_rank": 15.8,
           "best_rank": 9,
           "top1_days": 0,
-          "appearances": 27,
+          "appearances": 28,
           "delta": {
-            "type": "down",
-            "value": 1
-          }
-        },
-        {
-          "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 30입 / 1박스 (+증정)",
-          "brand": "옵티젠",
-          "price": 59900,
-          "link": "https://gift.kakao.com/product/11090567",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261211172147_12d79191f6a44efcac8a75ccd3148a56.jpg",
-          "avg_rank": 15.9,
-          "best_rank": 7,
-          "top1_days": 0,
-          "appearances": 10,
-          "delta": {
-            "type": "down",
-            "value": 1
+            "type": "up",
+            "value": 2
           }
         },
         {
@@ -314,13 +299,28 @@
           "price": 64900,
           "link": "https://gift.kakao.com/product/8254873",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223085927_5f5f0666bf83400bb548921dff989019.jpg",
-          "avg_rank": 16.2,
+          "avg_rank": 16.1,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 21,
+          "appearances": 22,
           "delta": {
             "type": "up",
-            "value": 5
+            "value": 4
+          }
+        },
+        {
+          "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 30입 / 1박스 (+증정)",
+          "brand": "옵티젠",
+          "price": 59900,
+          "link": "https://gift.kakao.com/product/11090567",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261211172147_12d79191f6a44efcac8a75ccd3148a56.jpg",
+          "avg_rank": 16.1,
+          "best_rank": 7,
+          "top1_days": 0,
+          "appearances": 11,
+          "delta": {
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -329,10 +329,10 @@
           "price": 15900,
           "link": "https://gift.kakao.com/product/5551542",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260513082713_f5025425b9024348b2621639f67a34af.jpg",
-          "avg_rank": 16.8,
+          "avg_rank": 16.9,
           "best_rank": 12,
           "top1_days": 0,
-          "appearances": 26,
+          "appearances": 27,
           "delta": {
             "type": "down",
             "value": 4
@@ -341,16 +341,16 @@
         {
           "name": "[정관장] 에브리타임 (10ml x 30포) _ 대한민국 명품 홍삼",
           "brand": "정관장",
-          "price": 96300,
+          "price": 107000,
           "link": "https://gift.kakao.com/product/1299642",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250911102608_c973ad48b2bb4d54a3a6e46a60a34a13.jpg",
-          "avg_rank": 17.2,
+          "avg_rank": 17.4,
           "best_rank": 12,
           "top1_days": 0,
-          "appearances": 14,
+          "appearances": 15,
           "delta": {
             "type": "down",
-            "value": 1
+            "value": 4
           }
         }
       ],

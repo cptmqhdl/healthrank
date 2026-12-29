@@ -1,14 +1,14 @@
 {
   "generated_from_dates": [
-    "2026-12-28 16:18",
-    "2026-12-29 02:13"
+    "2026-12-29 02:13",
+    "2026-12-29 16:37"
   ],
   "sites": {
     "kakao": {
       "id": "kakao",
       "label": "카카오톡 선물하기",
-      "date": "2026-12-28 16:18",
-      "prev_date": "2026-12-27",
+      "date": "2026-12-29 16:37",
+      "prev_date": "2026-12-28",
       "prev_gap_days": 1,
       "count": 12,
       "items": [
@@ -23,7 +23,7 @@
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142604_1fe2073d9448428c83ed1b5c6a3fbbe9.jpg",
           "delta": {
             "type": "up",
-            "value": 14
+            "value": 17
           }
         },
         {
@@ -36,8 +36,8 @@
           "link": "https://gift.kakao.com/product/2301047",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095213_aa0f42eb6893497bab643023f52a5cb5.jpg",
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -50,8 +50,8 @@
           "link": "https://gift.kakao.com/product/6576216",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261224093805_2b790b0987eb4136ae09b30289db345d.jpg",
           "delta": {
-            "type": "new",
-            "value": null
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -64,8 +64,8 @@
           "link": "https://gift.kakao.com/product/556025",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160323_63e7045618964eb0bfd2da21f9e89557.jpg",
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -83,22 +83,8 @@
           }
         },
         {
-          "key": "10056171",
-          "rank": 4,
-          "brand": "뉴트리포유",
-          "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 7입+2입 선물 - 선물하기 단독 에디션",
-          "price": 19900,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/10056171",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112102140_cb9daf75d089429ca8f8179f200f022c.jpg",
-          "delta": {
-            "type": "flat",
-            "value": 0
-          }
-        },
-        {
           "key": "11866425",
-          "rank": 5,
+          "rank": 4,
           "brand": "오쏘몰",
           "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10입 - 슬리브 기프트 에디션 (공식수입)",
           "price": 43900,
@@ -111,8 +97,36 @@
           }
         },
         {
-          "key": "2484405",
+          "key": "10056171",
+          "rank": 5,
+          "brand": "뉴트리포유",
+          "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 7입+2입 선물 - 선물하기 단독 에디션",
+          "price": 19900,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/10056171",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112102140_cb9daf75d089429ca8f8179f200f022c.jpg",
+          "delta": {
+            "type": "down",
+            "value": 1
+          }
+        },
+        {
+          "key": "14769345",
           "rank": 6,
+          "brand": "옵티젠",
+          "name": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+증정)_",
+          "price": 30000,
+          "ad": false,
+          "link": "https://gift.kakao.com/product/14769345",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
+          "delta": {
+            "type": "up",
+            "value": 3
+          }
+        },
+        {
+          "key": "2484405",
+          "rank": 7,
           "brand": "오쏘몰",
           "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
           "price": 99000,
@@ -126,7 +140,7 @@
         },
         {
           "key": "6371333",
-          "rank": 7,
+          "rank": 8,
           "brand": "정관장",
           "name": "[정관장] 활기력부스터 박스 (400mg x 20정 + 20ml x 20병,이중복합제형)",
           "price": 54000,
@@ -134,13 +148,13 @@
           "link": "https://gift.kakao.com/product/6371333",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160814_080e811fc3284193a168786ff96aa3f7.jpg",
           "delta": {
-            "type": "up",
+            "type": "down",
             "value": 1
           }
         },
         {
           "key": "2941722",
-          "rank": 8,
+          "rank": 9,
           "brand": "정관장",
           "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
           "price": 33500,
@@ -148,36 +162,22 @@
           "link": "https://gift.kakao.com/product/2941722",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142914_439ebfd0854c4236b9c608e484367b6c.jpg",
           "delta": {
-            "type": "up",
-            "value": 1
-          }
-        },
-        {
-          "key": "14769345",
-          "rank": 9,
-          "brand": "옵티젠",
-          "name": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+증정)_",
-          "price": 30000,
-          "ad": false,
-          "link": "https://gift.kakao.com/product/14769345",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
-          "delta": {
             "type": "down",
-            "value": 2
+            "value": 1
           }
         },
         {
-          "key": "3252731",
+          "key": "13180362",
           "rank": 10,
-          "brand": "고려은단",
-          "name": "고함량 비타민C 고려은단 메가도스C 3000 100포 / 분말비타민C",
-          "price": 24900,
+          "brand": "그레인온",
+          "name": "[그레인온] 골드 카무트 브랜드밀효소G 3개월분+10포증정(총100포) +파로저당단백칩 증정",
+          "price": 20000,
           "ad": false,
-          "link": "https://gift.kakao.com/product/3252731",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
+          "link": "https://gift.kakao.com/product/13180362",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261215090058_16feb82924f14849820f35f18de34277.jpg",
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "new",
+            "value": null
           }
         }
       ]
