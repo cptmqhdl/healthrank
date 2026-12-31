@@ -2,10 +2,10 @@
   "month": "2026-12",
   "sites": {
     "kakao": {
-      "days_collected": 29,
+      "days_collected": 30,
       "date_range": [
         "2026-12-01",
-        "2026-12-30"
+        "2026-12-31"
       ],
       "items": [
         {
@@ -17,10 +17,10 @@
           "avg_rank": 1.1,
           "best_rank": 1,
           "top1_days": 27,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 1
           }
         },
         {
@@ -28,14 +28,14 @@
           "brand": "정관장",
           "price": 55500,
           "link": "https://gift.kakao.com/product/556025",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160323_63e7045618964eb0bfd2da21f9e89557.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135949_e7333ffbdc6348668b052b176fc9a427.jpg",
           "avg_rank": 2.2,
           "best_rank": 1,
-          "top1_days": 2,
-          "appearances": 29,
+          "top1_days": 3,
+          "appearances": 30,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 1
           }
         },
         {
@@ -47,7 +47,7 @@
           "avg_rank": 2.7,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
             "type": "flat",
             "value": 0
@@ -62,7 +62,7 @@
           "avg_rank": 4.8,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
             "type": "down",
             "value": 1
@@ -77,7 +77,7 @@
           "avg_rank": 4.9,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
             "type": "up",
             "value": 1
@@ -92,10 +92,10 @@
           "avg_rank": 6.4,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
-            "type": "down",
-            "value": 1
+            "type": "flat",
+            "value": 0
           }
         },
         {
@@ -119,13 +119,13 @@
           "price": 30000,
           "link": "https://gift.kakao.com/product/14769345",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
-          "avg_rank": 8.2,
+          "avg_rank": 8.1,
           "best_rank": 4,
           "top1_days": 0,
-          "appearances": 14,
+          "appearances": 15,
           "delta": {
             "type": "up",
-            "value": 13
+            "value": 12
           }
         },
         {
@@ -133,11 +133,11 @@
           "brand": "정관장",
           "price": 33500,
           "link": "https://gift.kakao.com/product/2941722",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142914_439ebfd0854c4236b9c608e484367b6c.jpg",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135201_611e8186f69f4ae09885b40262f24904.jpg",
           "avg_rank": 8.4,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
             "type": "flat",
             "value": 0
@@ -148,11 +148,11 @@
           "brand": "정관장",
           "price": 54000,
           "link": "https://gift.kakao.com/product/6371333",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214160814_080e811fc3284193a168786ff96aa3f7.jpg",
-          "avg_rank": 9.9,
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135455_8e0a08ca0ecd4615b1f9ac7e424148ca.jpg",
+          "avg_rank": 9.8,
           "best_rank": 5,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
             "type": "up",
             "value": 3
@@ -164,13 +164,13 @@
           "price": 19900,
           "link": "https://gift.kakao.com/product/7320451",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
-          "avg_rank": 10.7,
+          "avg_rank": 10.9,
           "best_rank": 1,
           "top1_days": 5,
-          "appearances": 34,
+          "appearances": 35,
           "delta": {
             "type": "down",
-            "value": 8
+            "value": 11
           }
         },
         {
@@ -179,13 +179,13 @@
           "price": 32000,
           "link": "https://gift.kakao.com/product/12159594",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223143331_09e71f4603c548f89a999e1af34f238b.jpg",
-          "avg_rank": 11.4,
+          "avg_rank": 11.7,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 28,
+          "appearances": 29,
           "delta": {
-            "type": "up",
-            "value": 1
+            "type": "down",
+            "value": 8
           }
         },
         {
@@ -197,9 +197,9 @@
           "avg_rank": 12.1,
           "best_rank": 8,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
-            "type": "down",
+            "type": "up",
             "value": 3
           }
         },
@@ -208,14 +208,14 @@
           "brand": "정관장",
           "price": 46400,
           "link": "https://gift.kakao.com/product/7066484",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223142604_1fe2073d9448428c83ed1b5c6a3fbbe9.jpg",
-          "avg_rank": 13.9,
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135048_9684905d79324ad7a837367c66a2eeb7.jpg",
+          "avg_rank": 13.7,
           "best_rank": 1,
-          "top1_days": 2,
-          "appearances": 29,
+          "top1_days": 3,
+          "appearances": 31,
           "delta": {
-            "type": "up",
-            "value": 15
+            "type": "down",
+            "value": 3
           }
         },
         {
@@ -224,13 +224,13 @@
           "price": 24900,
           "link": "https://gift.kakao.com/product/3252731",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
-          "avg_rank": 13.9,
+          "avg_rank": 14.0,
           "best_rank": 10,
           "top1_days": 0,
-          "appearances": 26,
+          "appearances": 27,
           "delta": {
             "type": "down",
-            "value": 3
+            "value": 6
           }
         },
         {
@@ -272,10 +272,10 @@
           "avg_rank": 15.6,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 26,
+          "appearances": 27,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 1
           }
         },
         {
@@ -287,10 +287,10 @@
           "avg_rank": 15.7,
           "best_rank": 9,
           "top1_days": 0,
-          "appearances": 29,
+          "appearances": 30,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 3
           }
         },
         {
@@ -298,14 +298,14 @@
           "brand": "정관장",
           "price": 64900,
           "link": "https://gift.kakao.com/product/8254873",
-          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223085927_5f5f0666bf83400bb548921dff989019.jpg",
-          "avg_rank": 16.3,
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231140141_628c08a6ce29452a866f43aefeab800a.jpg",
+          "avg_rank": 16.2,
           "best_rank": 11,
           "top1_days": 0,
-          "appearances": 23,
+          "appearances": 24,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 5
           }
         },
         {
@@ -344,13 +344,13 @@
           "price": 107000,
           "link": "https://gift.kakao.com/product/1299642",
           "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250911102608_c973ad48b2bb4d54a3a6e46a60a34a13.jpg",
-          "avg_rank": 17.4,
+          "avg_rank": 17.2,
           "best_rank": 12,
           "top1_days": 0,
-          "appearances": 16,
+          "appearances": 17,
           "delta": {
-            "type": "down",
-            "value": 2
+            "type": "up",
+            "value": 3
           }
         }
       ],
@@ -358,10 +358,10 @@
       "label": "카카오톡 선물하기"
     },
     "daiso": {
-      "days_collected": 30,
+      "days_collected": 31,
       "date_range": [
         "2026-12-01",
-        "2026-12-30"
+        "2026-12-31"
       ],
       "items": [
         {
@@ -385,13 +385,13 @@
           "price": 5000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=032306417&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261125/thumb/300/032306417_00_005CDMjK3vDbSo9OtFJeb4.jpg",
-          "avg_rank": 3.5,
+          "avg_rank": 3.6,
           "best_rank": 1,
           "top1_days": 5,
-          "appearances": 11,
+          "appearances": 12,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "down",
+            "value": 1
           }
         },
         {
@@ -400,13 +400,13 @@
           "price": 3000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000292&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261124/thumb/300/600000292_00_01VcWQKfHfm4Z4uzC4GAhY.png",
-          "avg_rank": 3.9,
+          "avg_rank": 4.4,
           "best_rank": 1,
           "top1_days": 2,
-          "appearances": 11,
+          "appearances": 12,
           "delta": {
             "type": "down",
-            "value": 5
+            "value": 8
           }
         },
         {
@@ -505,10 +505,10 @@
           "price": 3000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000291&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261130/thumb/300/bh7ypDYceuuZGSapJUJA600000291_00_01bh7ypDYceuuZGSapJUJA.png",
-          "avg_rank": 6.3,
+          "avg_rank": 6.5,
           "best_rank": 1,
           "top1_days": 1,
-          "appearances": 12,
+          "appearances": 13,
           "delta": {
             "type": "down",
             "value": 6
@@ -534,10 +534,10 @@
       "label": "다이소몰"
     },
     "oliveyoung": {
-      "days_collected": 30,
+      "days_collected": 31,
       "date_range": [
         "2026-12-01",
-        "2026-12-30"
+        "2026-12-31"
       ],
       "items": [
         {
@@ -568,21 +568,6 @@
           "delta": {
             "type": "up",
             "value": 3
-          }
-        },
-        {
-          "name": "아이힐 비너스 질유산균 30캡슐 (+6캡슐) 증량 기획",
-          "brand": "아이힐",
-          "price": 28400,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000217101&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=6",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021710167ko.jpg?l=ko",
-          "avg_rank": 5.1,
-          "best_rank": 1,
-          "top1_days": 1,
-          "appearances": 9,
-          "delta": {
-            "type": "down",
-            "value": 2
           }
         },
         {
@@ -661,21 +646,6 @@
           }
         },
         {
-          "name": "[1+1]알디콤 Plus 숙취해소제 21ml 4포입",
-          "brand": "알디콤",
-          "price": 17100,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227457&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=9",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022745738ko.png?l=ko",
-          "avg_rank": 6.4,
-          "best_rank": 2,
-          "top1_days": 0,
-          "appearances": 11,
-          "delta": {
-            "type": "down",
-            "value": 7
-          }
-        },
-        {
           "name": "[2026 어워즈] 멜라메이트 구미 일반/로우슈가 40구미 (+테일러센츠 아로마 롤온)",
           "brand": "멜라메이트",
           "price": 16900,
@@ -688,6 +658,21 @@
           "delta": {
             "type": "down",
             "value": 5
+          }
+        },
+        {
+          "name": "[1+1]알디콤 Plus 숙취해소제 21ml 4포입",
+          "brand": "알디콤",
+          "price": 17300,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227457&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=10",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022745738ko.png?l=ko",
+          "avg_rank": 6.7,
+          "best_rank": 2,
+          "top1_days": 0,
+          "appearances": 12,
+          "delta": {
+            "type": "down",
+            "value": 8
           }
         },
         {
