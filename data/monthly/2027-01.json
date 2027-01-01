@@ -1,19 +1,19 @@
 {
   "month": "2027-01",
   "sites": {
-    "daiso": {
+    "kakao": {
       "days_collected": 1,
       "date_range": [
-        "2027-01-01",
-        "2027-01-01"
+        "2027-01-02",
+        "2027-01-02"
       ],
       "items": [
         {
-          "name": "동국 엑스트라버진 지중해 올리브3 21캡슐",
-          "brand": "",
-          "price": 5000,
-          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=610911345&recmYn=N",
-          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261127/thumb/300/610911345_00_01wuuflIKgI8o13eMKQ8Mw.jpg",
+          "name": "'데일리 비타민C' 오쏘몰 비타민C 디포 100정(50일분)+ODP 1포 증정 - 홀리데이 리미티드 에디션",
+          "brand": "오쏘몰",
+          "price": 28900,
+          "link": "https://gift.kakao.com/product/14396337",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095927_05f50182ad4348dbbe5db6b46d7771ca.jpg",
           "avg_rank": 1.0,
           "best_rank": 1,
           "top1_days": 1,
@@ -21,6 +21,362 @@
           "delta": {
             "type": "flat",
             "value": 0
+          }
+        },
+        {
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 7입+ODP 1포 증정 - 홀리데이 리미티드 에디션",
+          "brand": "오쏘몰",
+          "price": 34900,
+          "link": "https://gift.kakao.com/product/2301047",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214095213_aa0f42eb6893497bab643023f52a5cb5.jpg",
+          "avg_rank": 1.0,
+          "best_rank": 1,
+          "top1_days": 1,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "면역력 선물 [정관장] 에브리타임 레귤러 (10ml x 30포) _ 대한민국 명품 홍삼정농축액 함유",
+          "brand": "정관장",
+          "price": 62000,
+          "link": "https://gift.kakao.com/product/556025",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135949_e7333ffbdc6348668b052b176fc9a427.jpg",
+          "avg_rank": 2.0,
+          "best_rank": 2,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[10+2] 아임비타 멀티비티만 이뮨샷 10입 + 2병 추가증정 / 멀티비타민 비타민선물 에너지선물",
+          "brand": "종근당건강",
+          "price": 26900,
+          "link": "https://gift.kakao.com/product/6576216",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261224093805_2b790b0987eb4136ae09b30289db345d.jpg",
+          "avg_rank": 3.0,
+          "best_rank": 3,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "\"한국인 맞춤 명품 비타민\" 옵티젠 이뮨 멀티비타민&미네랄 10입+1입 / 1박스 (+1입 추가 GIFT/선물패키지)",
+          "brand": "옵티젠",
+          "price": 26900,
+          "link": "https://gift.kakao.com/product/7608679",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223105941_d945863f5199436c8c434dec89828245.jpg",
+          "avg_rank": 3.0,
+          "best_rank": 3,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 10입 - 슬리브 기프트 에디션 (공식수입)",
+          "brand": "오쏘몰",
+          "price": 43900,
+          "link": "https://gift.kakao.com/product/11866425",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261228085839_8ef119d387084b2a85334b9114f2a9ac.jpg",
+          "avg_rank": 4.0,
+          "best_rank": 4,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 7입+2입 선물 - 선물하기 단독 에디션",
+          "brand": "뉴트리포유",
+          "price": 19900,
+          "link": "https://gift.kakao.com/product/10056171",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261112102140_cb9daf75d089429ca8f8179f200f022c.jpg",
+          "avg_rank": 5.0,
+          "best_rank": 5,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "\"멀티비타민 이뮨 명작\" 옵티젠 마스터 컬렉션 종합비타민 멀티팩 30포 / 1박스 (+증정)_",
+          "brand": "옵티젠",
+          "price": 30000,
+          "link": "https://gift.kakao.com/product/14769345",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261214111829_8d4fa6e9faf54ccfad73bd57960e58d0.jpg",
+          "avg_rank": 6.0,
+          "best_rank": 6,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "에너지선물 [정관장] 활기력 에너지박스 (30ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
+          "brand": "정관장",
+          "price": 46400,
+          "link": "https://gift.kakao.com/product/7066484",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135048_9684905d79324ad7a837367c66a2eeb7.jpg",
+          "avg_rank": 7.0,
+          "best_rank": 2,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "down",
+            "value": 10
+          }
+        },
+        {
+          "name": "독일 명품 비타민 오쏘몰 이뮨 멀티비타민&미네랄 30입+ODP 2포 증정 - 홀리데이 리미티드 에디션",
+          "brand": "오쏘몰",
+          "price": 99000,
+          "link": "https://gift.kakao.com/product/2484405",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261226114748_b75603191f3c4161ae1da6a40debd627.jpeg",
+          "avg_rank": 7.0,
+          "best_rank": 7,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "에너지선물 [정관장] 활기력 맥스 에너지박스 (20ml x 16병) + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
+          "brand": "정관장",
+          "price": 33500,
+          "link": "https://gift.kakao.com/product/2941722",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135201_611e8186f69f4ae09885b40262f24904.jpg",
+          "avg_rank": 8.0,
+          "best_rank": 8,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[정관장] 활기력부스터 박스 (400mg x 20정 + 20ml x 20병,이중복합제형)",
+          "brand": "정관장",
+          "price": 54000,
+          "link": "https://gift.kakao.com/product/6371333",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231135455_8e0a08ca0ecd4615b1f9ac7e424148ca.jpg",
+          "avg_rank": 9.0,
+          "best_rank": 9,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[센트룸] 맛있는 멀티비타민 미네랄 멀티구미 (80구미)",
+          "brand": "센트룸",
+          "price": 24000,
+          "link": "https://gift.kakao.com/product/7320451",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261208110655_6b2a7ca037c5412f97fcb1bec9894c39.jpg",
+          "avg_rank": 10.0,
+          "best_rank": 10,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "비타민 선물 추천 아임비타 멀티비타민 이뮨샷 1박스(5입) / 비타민선물 응원선물 에너지 선물 직장동료 선물",
+          "brand": "종근당건강",
+          "price": 15900,
+          "link": "https://gift.kakao.com/product/5551542",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260513082713_f5025425b9024348b2621639f67a34af.jpg",
+          "avg_rank": 11.0,
+          "best_rank": 11,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "명품 비타민 뉴트리포유 듀얼+ 이뮨 종합 멀티비타민&미네랄 30입+스폐셜기프트 - 선물하기 단독 기획팩",
+          "brand": "뉴트리포유",
+          "price": 56900,
+          "link": "https://gift.kakao.com/product/10650891",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261215121445_d5efef7413fe41e080379d8fc51cee1e.jpg",
+          "avg_rank": 13.0,
+          "best_rank": 13,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "고함량 비타민C 고려은단 메가도스C 3000 100포 / 분말비타민C",
+          "brand": "고려은단",
+          "price": 29900,
+          "link": "https://gift.kakao.com/product/3252731",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20260909091732_b68718856ae342d0b37c3e36916af86b.jpg",
+          "avg_rank": 14.0,
+          "best_rank": 14,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "고려은단 메가도스 이뮨샷 최고심 에디션 (20개입)+파우치 증정 / 멀티비타민 아미노산 아르기닌",
+          "brand": "고려은단",
+          "price": 39900,
+          "link": "https://gift.kakao.com/product/7044096",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261221092901_60ce94dc436147c69d39be979f852b9b.jpg",
+          "avg_rank": 15.0,
+          "best_rank": 15,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "신상비타민선물 [정관장] 활기마이트(액상30ml+분말500mg) 7입 + [증정] 페레로로쉐 + 에너지 활기력샷 3입",
+          "brand": "정관장",
+          "price": 32000,
+          "link": "https://gift.kakao.com/product/12159594",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261223143331_09e71f4603c548f89a999e1af34f238b.jpg",
+          "avg_rank": 16.0,
+          "best_rank": 16,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[정관장] 에브리타임 (10ml x 30포) _ 대한민국 명품 홍삼",
+          "brand": "정관장",
+          "price": 107000,
+          "link": "https://gift.kakao.com/product/1299642",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250911102608_c973ad48b2bb4d54a3a6e46a60a34a13.jpg",
+          "avg_rank": 17.0,
+          "best_rank": 17,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[정관장] 에브리타임 샷 (20ml x 20병) _ 대한민국 명품 홍삼정농축액 함유",
+          "brand": "정관장",
+          "price": 51200,
+          "link": "https://gift.kakao.com/product/7621131",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250911102423_76562725fddb4dd3b783f7571bf3181e.jpg",
+          "avg_rank": 18.0,
+          "best_rank": 18,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[정관장] 에브리타임 샷 (20ml x 30병) _ 대한민국 명품 홍삼정농축액 함유",
+          "brand": "정관장",
+          "price": 73600,
+          "link": "https://gift.kakao.com/product/8254873",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20261231140141_628c08a6ce29452a866f43aefeab800a.jpg",
+          "avg_rank": 19.0,
+          "best_rank": 19,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "\"면역력 증진\" 정원삼 6년근 고려홍삼정 365스틱 30포",
+          "brand": "정원삼",
+          "price": 28900,
+          "link": "https://gift.kakao.com/product/5374831",
+          "image": "https://img1.kakaocdn.net/thumb/C175x175@2x.fwebp.q82/?fname=https%3A%2F%2Fst.kakaocdn.net%2Fproduct%2Fgift%2Fproduct%2F20250515235516_d15115b9c0be437fb1039486f2a305ef.jpg",
+          "avg_rank": 20.0,
+          "best_rank": 20,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        }
+      ],
+      "id": "kakao",
+      "label": "카카오톡 선물하기"
+    },
+    "daiso": {
+      "days_collected": 2,
+      "date_range": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "items": [
+        {
+          "name": "경남제약 레모나 비타민 젤리 43 g 레몬맛",
+          "brand": "",
+          "price": 1000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=610287331&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261218/thumb/300/610287331_00_00nNevTEHObivckLRfdqTE.jpg",
+          "avg_rank": 1.0,
+          "best_rank": 1,
+          "top1_days": 1,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "동국 엑스트라버진 지중해 올리브3 21캡슐",
+          "brand": "",
+          "price": 5000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=610911345&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261127/thumb/300/610911345_00_01wuuflIKgI8o13eMKQ8Mw.jpg",
+          "avg_rank": 1.5,
+          "best_rank": 1,
+          "top1_days": 1,
+          "appearances": 2,
+          "delta": {
+            "type": "down",
+            "value": 1
           }
         },
         {
@@ -39,11 +395,11 @@
           }
         },
         {
-          "name": "대웅제약 KIDS 철분 츄어블정 12정 12일분",
+          "name": "홀베리 유기농 레드와인 비니거 10포",
           "brand": "",
-          "price": 1000,
-          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000288&recmYn=N",
-          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261124/thumb/300/600000288_00_01ndXDBIMHvqXv4wKm9Z1y.png",
+          "price": 5000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=965923448&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261124/thumb/300/9wHatcSQ1U5mfdjtfoTV965923448_00_009wHatcSQ1U5mfdjtfoTV.jpg",
           "avg_rank": 3.0,
           "best_rank": 3,
           "top1_days": 0,
@@ -51,6 +407,21 @@
           "delta": {
             "type": "flat",
             "value": 0
+          }
+        },
+        {
+          "name": "대웅제약 KIDS 철분 츄어블정 12정 12일분",
+          "brand": "",
+          "price": 1000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000288&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261124/thumb/300/600000288_00_01ndXDBIMHvqXv4wKm9Z1y.png",
+          "avg_rank": 4.0,
+          "best_rank": 3,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "down",
+            "value": 2
           }
         },
         {
@@ -99,11 +470,56 @@
           }
         },
         {
+          "name": "셀렉스 프로틴 오리지널 125 ml",
+          "brand": "",
+          "price": 1000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=112103041&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261106/thumb/300/U3ztUnoKK718MYJCZ53y112103041_00_00U3ztUnoKK718MYJCZ53y.jpg",
+          "avg_rank": 6.0,
+          "best_rank": 6,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[카스피 그릭 요거트] 휴럼 요거베리 상온 발효 카스피 그릭 요거트 스타터 10포",
+          "brand": "",
+          "price": 5000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=942510021&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261130/thumb/300/942510021_00_013rjMOG5F0IGsUOSEf2wP.jpg",
+          "avg_rank": 6.5,
+          "best_rank": 4,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "up",
+            "value": 5
+          }
+        },
+        {
           "name": "[김희애 PICK] [꿀생강] 뉴트리원 허니 진저샷 10포 10일분",
           "brand": "",
           "price": 5000,
           "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=994852979&recmYn=N",
           "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261106/thumb/300/jSDhWMMLo82sBxV78Wvd994852979_00_00jSDhWMMLo82sBxV78Wvd.jpg",
+          "avg_rank": 7.0,
+          "best_rank": 7,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "[디카페인][다영 PICK] 셀트리온 다이어트 한 잔 슬림S프레소 디카페인 커피맛 10포 5일분",
+          "brand": "",
+          "price": 3000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=025575356&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261217/thumb/300/025575356_00_01OWF3hxeybaQjDMqdq7AT.jpg",
           "avg_rank": 7.0,
           "best_rank": 7,
           "top1_days": 0,
@@ -129,11 +545,26 @@
           }
         },
         {
-          "name": "[카스피 그릭 요거트] 휴럼 요거베리 상온 발효 카스피 그릭 요거트 스타터 10포",
+          "name": "[9세~전연령][올인원 비타민 앰플] 대웅제약 Teens 비타 트위스트샷 3병 3일분",
+          "brand": "",
+          "price": 3000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000292&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261124/thumb/300/600000292_00_01VcWQKfHfm4Z4uzC4GAhY.png",
+          "avg_rank": 8.0,
+          "best_rank": 8,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
+        },
+        {
+          "name": "안국 기억력 혈행 은행잎 징코 30정 30일분",
           "brand": "",
           "price": 5000,
-          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=942510021&recmYn=N",
-          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261130/thumb/300/942510021_00_013rjMOG5F0IGsUOSEf2wP.jpg",
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=286314615&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/CMS/20261110/thumb/300/286314615_00_00UUQFVudUGN0Fse2viHgj.jpg",
           "avg_rank": 9.0,
           "best_rank": 9,
           "top1_days": 0,
@@ -157,16 +588,31 @@
             "type": "flat",
             "value": 0
           }
+        },
+        {
+          "name": "[김희애 PICK] [진한생강] 뉴트리원 커큐민 진저샷 10포 10일분",
+          "brand": "",
+          "price": 5000,
+          "link": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=994852980&recmYn=N",
+          "image": "https://cdn.daisomall.co.kr/file/resize/PD/20261106/thumb/300/aF75qAptEVyP3GSX3LbE994852980_00_00aF75qAptEVyP3GSX3LbE.jpg",
+          "avg_rank": 10.0,
+          "best_rank": 10,
+          "top1_days": 0,
+          "appearances": 1,
+          "delta": {
+            "type": "flat",
+            "value": 0
+          }
         }
       ],
       "id": "daiso",
       "label": "다이소몰"
     },
     "oliveyoung": {
-      "days_collected": 1,
+      "days_collected": 2,
       "date_range": [
         "2027-01-01",
-        "2027-01-01"
+        "2027-01-02"
       ],
       "items": [
         {
@@ -177,26 +623,26 @@
           "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024492948ko.jpg?l=ko",
           "avg_rank": 1.0,
           "best_rank": 1,
-          "top1_days": 1,
-          "appearances": 1,
+          "top1_days": 2,
+          "appearances": 2,
           "delta": {
             "type": "flat",
             "value": 0
           }
         },
         {
-          "name": "[1월올영픽] 판도라 브이트리티 7/15일분 / 브이펌킨티 14일분",
-          "brand": "판도라",
-          "price": 24300,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227334&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=2",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022733460ko.jpg?l=ko",
-          "avg_rank": 2.0,
+          "name": "[한선화 PICK] 프로뉴트리션 듀얼플랜 다이어트 유산균 14포",
+          "brand": "프로뉴트리션",
+          "price": 37800,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205496&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=2",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020549626ko.jpg?l=ko",
+          "avg_rank": 3.0,
           "best_rank": 2,
           "top1_days": 0,
-          "appearances": 1,
+          "appearances": 2,
           "delta": {
-            "type": "flat",
-            "value": 0
+            "type": "up",
+            "value": 2
           }
         },
         {
@@ -215,11 +661,11 @@
           }
         },
         {
-          "name": "[한선화 PICK] 프로뉴트리션 듀얼플랜 다이어트 유산균 14포",
-          "brand": "프로뉴트리션",
-          "price": 37800,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000205496&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=4",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020549626ko.jpg?l=ko",
+          "name": "올더베러 웰니스 구미 30일분 택1 (어워즈 기획/단품)",
+          "brand": "올더베러",
+          "price": 10900,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000245874&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=4",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024587429ko.jpg?l=ko",
           "avg_rank": 4.0,
           "best_rank": 4,
           "top1_days": 0,
@@ -230,11 +676,26 @@
           }
         },
         {
-          "name": "콜레올로지 PRO 600mg*30정/60정/120정 (15/30/60일분)",
+          "name": "[1월올영픽] 판도라 브이트리티 7/15일분 / 브이펌킨티 14일분",
+          "brand": "판도라",
+          "price": 24300,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000227334&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=7",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022733460ko.jpg?l=ko",
+          "avg_rank": 4.5,
+          "best_rank": 2,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "down",
+            "value": 5
+          }
+        },
+        {
+          "name": "콜레올로지 버닝올로지 디데이 3.8g*5포 (5일분)",
           "brand": "푸드올로지",
-          "price": 17400,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000175634&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=5",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A00000017563488ko.jpg?l=ko",
+          "price": 15680,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000170108&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=5",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A00000017010824ko.jpg?l=ko",
           "avg_rank": 5.0,
           "best_rank": 5,
           "top1_days": 0,
@@ -242,6 +703,21 @@
           "delta": {
             "type": "flat",
             "value": 0
+          }
+        },
+        {
+          "name": "[7일특가] 히말라야 숙취해소 파티스마트 츄 2개입 (베리/망고)",
+          "brand": "히말라야",
+          "price": 990,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229020&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=3",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022902013ko.jpg?l=ko",
+          "avg_rank": 5.5,
+          "best_rank": 3,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "up",
+            "value": 5
           }
         },
         {
@@ -260,13 +736,13 @@
           }
         },
         {
-          "name": "[골라담기] CJ웰케어 건강루틴 가격혁명 12종 택 1",
-          "brand": "씨제이웰케어",
-          "price": 6900,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=7",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024786110ko.jpg?l=ko",
-          "avg_rank": 7.0,
-          "best_rank": 7,
+          "name": "[2026 어워즈] 헬스헬퍼 맥스컷 프로 크롬 60캡슐",
+          "brand": "헬스헬퍼",
+          "price": 18900,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004630&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=6",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100463005ko.jpg?l=ko",
+          "avg_rank": 6.0,
+          "best_rank": 6,
           "top1_days": 0,
           "appearances": 1,
           "delta": {
@@ -275,11 +751,26 @@
           }
         },
         {
-          "name": "[7일특가] 히말라야 숙취해소 파티스마트 츄 2개입 (베리/망고)",
-          "brand": "히말라야",
-          "price": 990,
-          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000229020&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=8",
-          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022902013ko.jpg?l=ko",
+          "name": "콜레올로지 PRO 600mg*30정/60정/120정 (15/30/60일분)",
+          "brand": "푸드올로지",
+          "price": 16500,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000175634&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=9",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A00000017563492ko.jpg?l=ko",
+          "avg_rank": 7.0,
+          "best_rank": 5,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "down",
+            "value": 4
+          }
+        },
+        {
+          "name": "[2026 어워즈] 멜라메이트 구미 일반/로우슈가 40구미 (+테일러센츠 아로마 롤온)",
+          "brand": "멜라메이트",
+          "price": 16900,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005348&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=8",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100534802ko.jpg?l=ko",
           "avg_rank": 8.0,
           "best_rank": 8,
           "top1_days": 0,
@@ -287,6 +778,21 @@
           "delta": {
             "type": "flat",
             "value": 0
+          }
+        },
+        {
+          "name": "[골라담기] CJ웰케어 건강루틴 가격혁명 12종 택 1",
+          "brand": "씨제이웰케어",
+          "price": 6900,
+          "link": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247861&dispCatNo=90000010009&trackingCd=Best_Sellingbest&t_page=랭킹&t_click=판매랭킹_건강식품_상품상세&t_number=10",
+          "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024786110ko.jpg?l=ko",
+          "avg_rank": 8.5,
+          "best_rank": 7,
+          "top1_days": 0,
+          "appearances": 2,
+          "delta": {
+            "type": "down",
+            "value": 3
           }
         },
         {
